@@ -1,0 +1,33 @@
+{
+ "n": 3914,
+ "name": "Emergency Fund Guide",
+ "function": "interactive guide to emergency fund with worked examples, common traps and frequently asked questions",
+ "palette": "#facc15",
+ "layout": "split",
+ "port": 39140,
+ "defaults": [
+  1000.0,
+  0.58,
+  12.0,
+  10.0
+ ],
+ "result": [
+  1071.86,
+  71.86,
+  120.0,
+  1069.6
+ ],
+ "inputs": [
+  "Worked example amount",
+  "Monthly rate in the example (%)",
+  "Months in the example",
+  "Monthly fee in the example"
+ ],
+ "outputs": [
+  "Example final amount (compound)",
+  "Interest part of the example",
+  "Fees over the example",
+  "Simple-interest comparison"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"20\" y=\"20\" width=\"36\" height=\"36\" fill=\"#facc15\"/><rect x=\"62\" y=\"20\" width=\"36\" height=\"36\" fill=\"#facc15\" opacity=\".55\"/><rect x=\"20\" y=\"62\" width=\"36\" height=\"36\" fill=\"#facc15\" opacity=\".55\"/><rect x=\"62\" y=\"62\" width=\"36\" height=\"36\" fill=\"#facc15\"/></svg>"
+}
